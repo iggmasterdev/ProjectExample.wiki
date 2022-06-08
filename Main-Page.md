@@ -1,5 +1,4 @@
-# ProjectExample
-Final Project Example of Masa QA Course
+# Final Project Example of Masa QA Course
 
 Software under testing (SUT): 
 
@@ -19,5 +18,6 @@ Software under testing (SUT):
  * Сompatibility
 
 5. **Test Case Examples:**
-6. **Test cases for the automation:**
-7. **Defects Examples:**  
+6. **Test Checklist Examples:**
+7. **Test cases for the automation:**
+8. **Defects Examples:**  
