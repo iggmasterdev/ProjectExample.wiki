@@ -19,6 +19,7 @@ https://github.com/iggmasterdev/ProjectExample/wiki/MindMaps
  * Сompatibility
 
 5. **Test Case Examples:**
+https://github.com/iggmasterdev/ProjectExample/wiki/Test-Cases
 6. **Test Checklist Examples:**
 https://github.com/iggmasterdev/ProjectExample/wiki/Test-Checklist
 7. **Test cases for the automation:**
