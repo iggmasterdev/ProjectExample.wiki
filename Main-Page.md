@@ -19,5 +19,6 @@ Software under testing (SUT):
 
 5. **Test Case Examples:**
 6. **Test Checklist Examples:**
+https://github.com/iggmasterdev/ProjectExample/wiki/Test-Checklist
 7. **Test cases for the automation:**
 8. **Defects Examples:**  
