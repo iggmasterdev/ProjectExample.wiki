@@ -3,6 +3,7 @@
 Software under testing (SUT): 
 
 1. **The decomposition of the list of functions is presented in a mind map.**
+https://github.com/iggmasterdev/ProjectExample/wiki/MindMaps
 
 
 2. **The list of priority functions and components that are involved in the work:**
